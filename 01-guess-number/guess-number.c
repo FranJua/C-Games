@@ -8,23 +8,35 @@ int main() {
 
 	int number;
 	int guess;
-
-	printf("Welcome to the game: Guess the number!\n");
-
-	printf("Write a number between 1 and 100.\n");
+	char answer;
 
 	srand(time(NULL));
-	number = rand() % 100 + 1;
 
 	do {
-		scanf("%d", &guess);
+		printf("Welcome to the game: Guess the number!\n");
+		printf("Write a number between 1 and 100.\n");
 
-		if (guess < number)
-			printf("Number too small!\nTry again!\n");
-		else if (guess > number)
-			printf("Number too big!\nTry again!\n");
-		else printf("You win!\n");
-	} while (guess != number);
+		int totguess = 0;
+		number = rand() % 100 + 1;
+
+		do {
+			scanf("%d", &guess);
+			totguess++;
+
+			if (guess < number && totguess < 6)
+				printf("Number too small!\nTry again!\n");
+			else if (guess > number && totguess < 6)
+				printf("Number too big!\nTry again!");
+			else if (totguess > 5)
+				printf("Too many guess: you lose!\n");
+			else printf("You win!\nDo you wanna play again?");
+
+		} while (guess != number && totguess < 6);
+
+		printf("Do you wanna play again?\n");
+		scanf(" %c", &answer);
+
+} while (answer == 'y');
 
 	return 0;
 }

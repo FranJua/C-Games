@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\C-Games\\01-guess-number\\guess-number\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3DA88-A198-4EF1-A709-CAFC4A85977E}|guess-number\\guess-number.vcxproj|C:\\dev\\C-Games\\01-guess-number\\guess-number.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "guess-number.c",
+              "DocumentMoniker": "C:\\dev\\C-Games\\01-guess-number\\guess-number.c",
+              "RelativeDocumentMoniker": "..\\guess-number.c",
+              "ToolTip": "C:\\dev\\C-Games\\01-guess-number\\guess-number.c",
+              "RelativeToolTip": "..\\guess-number.c",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-13T03:48:00.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
