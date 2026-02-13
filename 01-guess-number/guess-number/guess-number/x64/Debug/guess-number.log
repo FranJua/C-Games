@@ -1,3 +1,0 @@
-﻿  guess-number.c
-C:\dev\C-Games\01-guess-number\guess-number.c(13,8): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
-  guess-number.vcxproj -> C:\dev\C-Games\01-guess-number\guess-number\x64\Debug\guess-number.exe
